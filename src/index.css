@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Apple-Font;
+  src: url(./assets/AppleFont-FontsFree-Net-SF-Compact-Rounded-Regular.ttf);
+}
+
+* {
+  font-family: Apple-Font;
+}
